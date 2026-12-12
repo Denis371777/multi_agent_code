@@ -1,0 +1,7 @@
+# DSH: локальные отчёты о правах доступа (не проектные данные)
+.dsh/acl-reports/
+
+# ОС и редакторы
+Thumbs.db
+desktop.ini
+.DS_Store
